@@ -1,0 +1,490 @@
+{
+ "framework": "ragas 0.4.3",
+ "n_scored": 39,
+ "n_in_material": 39,
+ "contexts_per_question": 4,
+ "judge_models": [
+  "gemini-3.1-flash-lite",
+  "gemini-3.5-flash"
+ ],
+ "tutor_models": [
+  "gemini-3.5-flash-lite"
+ ],
+ "embedding_model": "BAAI/bge-small-en-v1.5",
+ "metrics": {
+  "faithfulness": {
+   "mean": 0.9632,
+   "ci95": 0.0416,
+   "n": 39
+  },
+  "answer_relevancy": {
+   "mean": 0.9086,
+   "ci95": 0.0265,
+   "n": 39
+  },
+  "llm_context_precision_with_reference": {
+   "mean": 0.9174,
+   "ci95": 0.0598,
+   "n": 39
+  },
+  "context_recall": {
+   "mean": 1.0,
+   "ci95": 0.0,
+   "n": 39
+  }
+ },
+ "by_stratum": {
+  "lecture-board": {
+   "faithfulness": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 5
+   },
+   "answer_relevancy": {
+    "mean": 0.9329,
+    "ci95": 0.0378,
+    "n": 5
+   },
+   "llm_context_precision_with_reference": {
+    "mean": 0.8833,
+    "ci95": 0.1905,
+    "n": 5
+   },
+   "context_recall": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 5
+   }
+  },
+  "lecture-speech": {
+   "faithfulness": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 5
+   },
+   "answer_relevancy": {
+    "mean": 0.9113,
+    "ci95": 0.0506,
+    "n": 5
+   },
+   "llm_context_precision_with_reference": {
+    "mean": 0.9278,
+    "ci95": 0.0701,
+    "n": 5
+   },
+   "context_recall": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 5
+   }
+  },
+  "slide": {
+   "faithfulness": {
+    "mean": 0.925,
+    "ci95": 0.147,
+    "n": 8
+   },
+   "answer_relevancy": {
+    "mean": 0.9105,
+    "ci95": 0.047,
+    "n": 8
+   },
+   "llm_context_precision_with_reference": {
+    "mean": 0.9896,
+    "ci95": 0.0204,
+    "n": 8
+   },
+   "context_recall": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 8
+   }
+  },
+  "textbook-figure": {
+   "faithfulness": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 7
+   },
+   "answer_relevancy": {
+    "mean": 0.8326,
+    "ci95": 0.1047,
+    "n": 7
+   },
+   "llm_context_precision_with_reference": {
+    "mean": 0.9405,
+    "ci95": 0.1167,
+    "n": 7
+   },
+   "context_recall": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 7
+   }
+  },
+  "textbook-maths": {
+   "faithfulness": {
+    "mean": 0.963,
+    "ci95": 0.0726,
+    "n": 9
+   },
+   "answer_relevancy": {
+    "mean": 0.9311,
+    "ci95": 0.0354,
+    "n": 9
+   },
+   "llm_context_precision_with_reference": {
+    "mean": 0.8241,
+    "ci95": 0.2116,
+    "n": 9
+   },
+   "context_recall": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 9
+   }
+  },
+  "textbook-prose": {
+   "faithfulness": {
+    "mean": 0.9,
+    "ci95": 0.196,
+    "n": 5
+   },
+   "answer_relevancy": {
+    "mean": 0.9443,
+    "ci95": 0.0627,
+    "n": 5
+   },
+   "llm_context_precision_with_reference": {
+    "mean": 0.9611,
+    "ci95": 0.0762,
+    "n": 5
+   },
+   "context_recall": {
+    "mean": 1.0,
+    "ci95": 0.0,
+    "n": 5
+   }
+  }
+ },
+ "unscored": {
+  "faithfulness": 0,
+  "answer_relevancy": 0,
+  "llm_context_precision_with_reference": 0,
+  "context_recall": 0
+ },
+ "per_question": [
+  {
+   "id": "in-01",
+   "stratum": "textbook-prose",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9438,
+   "llm_context_precision_with_reference": 0.8056,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-02",
+   "stratum": "textbook-prose",
+   "faithfulness": 0.5,
+   "answer_relevancy": 0.821,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-03",
+   "stratum": "textbook-prose",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9768,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-04",
+   "stratum": "textbook-prose",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9932,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-05",
+   "stratum": "textbook-prose",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9867,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-07",
+   "stratum": "textbook-maths",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9461,
+   "llm_context_precision_with_reference": 0.75,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-08",
+   "stratum": "textbook-maths",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8827,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-09",
+   "stratum": "textbook-maths",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9004,
+   "llm_context_precision_with_reference": 0.8333,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-10",
+   "stratum": "textbook-maths",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9898,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-11",
+   "stratum": "textbook-maths",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8678,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-12",
+   "stratum": "textbook-maths",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9633,
+   "llm_context_precision_with_reference": 0.8333,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-13",
+   "stratum": "textbook-maths",
+   "faithfulness": 0.6667,
+   "answer_relevancy": 0.9842,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-14",
+   "stratum": "textbook-maths",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.988,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-15",
+   "stratum": "textbook-maths",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8578,
+   "llm_context_precision_with_reference": 0.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-16",
+   "stratum": "textbook-figure",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9433,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-17",
+   "stratum": "slide",
+   "faithfulness": 0.4,
+   "answer_relevancy": 0.8291,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-18",
+   "stratum": "slide",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9074,
+   "llm_context_precision_with_reference": 0.9167,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-19",
+   "stratum": "slide",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9808,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-20",
+   "stratum": "slide",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9032,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-21",
+   "stratum": "slide",
+   "faithfulness": 1.0,
+   "answer_relevancy": 1.0,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-22",
+   "stratum": "slide",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9708,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-23",
+   "stratum": "slide",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8665,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-24",
+   "stratum": "slide",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8266,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-25",
+   "stratum": "lecture-speech",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8607,
+   "llm_context_precision_with_reference": 0.9167,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-26",
+   "stratum": "lecture-speech",
+   "faithfulness": 1.0,
+   "answer_relevancy": 1.0,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-27",
+   "stratum": "lecture-speech",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9344,
+   "llm_context_precision_with_reference": 0.8056,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-29",
+   "stratum": "lecture-speech",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8965,
+   "llm_context_precision_with_reference": 0.9167,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-30",
+   "stratum": "lecture-speech",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8647,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-31",
+   "stratum": "lecture-board",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9278,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-32",
+   "stratum": "lecture-board",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9414,
+   "llm_context_precision_with_reference": 0.9167,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-33",
+   "stratum": "lecture-board",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9109,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-34",
+   "stratum": "lecture-board",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8844,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-35",
+   "stratum": "lecture-board",
+   "faithfulness": 1.0,
+   "answer_relevancy": 1.0,
+   "llm_context_precision_with_reference": 0.5,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-36",
+   "stratum": "textbook-figure",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9353,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-37",
+   "stratum": "textbook-figure",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8732,
+   "llm_context_precision_with_reference": 0.5833,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-38",
+   "stratum": "textbook-figure",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.5748,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-39",
+   "stratum": "textbook-figure",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.8578,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-40",
+   "stratum": "textbook-figure",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.9407,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  },
+  {
+   "id": "in-41",
+   "stratum": "textbook-figure",
+   "faithfulness": 1.0,
+   "answer_relevancy": 0.7033,
+   "llm_context_precision_with_reference": 1.0,
+   "context_recall": 1.0
+  }
+ ]
+}

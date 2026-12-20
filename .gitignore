@@ -1,0 +1,15 @@
+*.pyc
+.DS_Store
+.claude/
+.env
+.venv/
+__pycache__/
+data/kb/
+data/models/
+data/raw/
+data/tts_cache/
+data/work/
+outputs/
+data/jobs.json
+data/asr_cache/
+data/llm_cache/

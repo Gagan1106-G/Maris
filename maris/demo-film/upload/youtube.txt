@@ -1,0 +1,30 @@
+TITLE
+Maris: a tutor that can only say what your course says | Multimodal AI Hackathon 2026, Track D
+
+DESCRIPTION
+Maris reads a course's textbook, slide decks and lecture videos, then tutors, tests and teaches a student from that material alone. Every sentence of an answer carries a number that opens the textbook page with the passage outlined, the slide, or the lecture at the second it was said. If the course does not cover a question, it says so.
+
+In this film
+0:00  A lecture, and what the product reads from the board
+0:17  A course says everything three times
+0:35  Maris
+0:48  A question, an answer, and its proof: the page and the second of the lecture
+1:28  Why it reads with vision: a textbook whose file has no formulas in it
+1:59  Questions the course does not cover, and a question asked in Hinglish
+2:26  Checked questions, misconceptions, and a model of what you know
+2:59  Lessons: a short film on your weakest concept, cut from your own course
+3:14  Measured, not claimed
+4:05  Every answer shows its proof
+
+Built for Track D (Personalized Tutoring & Adaptive Learning) of the Multimodal AI Hackathon 2026.
+
+Every picture in this film is real: lecture footage from the course, screen recordings of the running app, pages and slides of the course files, and charts drawn from the evaluation's result files. No image or video generation model was used. Narration: Kokoro-82M (text to speech). The film and the product were written with Claude Code.
+
+Credits
+Lecture footage: MIT OpenCourseWare, 8.01SC Classical Mechanics, Fall 2016 (CC BY-NC-SA 4.0).
+Textbook: OpenStax, University Physics Volume 1 (CC BY-NC-SA 4.0). Access for free at https://openstax.org/details/books/university-physics-volume-1
+Slides: Collin College Physics Department, PHYS 2425 Lecture Slides (CC BY 4.0).
+This film is released under CC BY-NC-SA 4.0.
+
+SETTINGS
+Visibility: Unlisted. Audience: not made for kids. Language: English. Subtitles: upload maris-film.srt (English).

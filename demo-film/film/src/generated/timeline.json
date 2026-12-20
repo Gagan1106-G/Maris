@@ -1,0 +1,275 @@
+{
+ "fps": 30,
+ "seconds": 261.2,
+ "shots": [
+  {
+   "id": "S1",
+   "start": 0,
+   "seconds": 17.5
+  },
+  {
+   "id": "S2",
+   "start": 17.5,
+   "seconds": 17.5
+  },
+  {
+   "id": "S3",
+   "start": 35,
+   "seconds": 13.5
+  },
+  {
+   "id": "S4",
+   "start": 48.5,
+   "seconds": 40.314
+  },
+  {
+   "id": "S5",
+   "start": 88.8,
+   "seconds": 31
+  },
+  {
+   "id": "S6",
+   "start": 119.8,
+   "seconds": 26.233333333333334
+  },
+  {
+   "id": "S7",
+   "start": 146.03333333333333,
+   "seconds": 33.2
+  },
+  {
+   "id": "S7b",
+   "start": 179.23333333333332,
+   "seconds": 15.080000000000002
+  },
+  {
+   "id": "S8",
+   "start": 194.3,
+   "seconds": 51.400000000000006
+  },
+  {
+   "id": "S9",
+   "start": 245.7,
+   "seconds": 15.5
+  }
+ ],
+ "cues": [
+  {
+   "line": "s2a",
+   "shot": "S2",
+   "start": 18,
+   "seconds": 4.904,
+   "text": "A course says everything three times. On the board. In the textbook. On a slide."
+  },
+  {
+   "line": "s2b",
+   "shot": "S2",
+   "start": 28.2,
+   "seconds": 2.743,
+   "text": "Ask a chatbot, and it answers from somewhere else."
+  },
+  {
+   "line": "s3a",
+   "shot": "S3",
+   "start": 36.2,
+   "seconds": 1.97,
+   "text": "Maris. A study companion you can check."
+  },
+  {
+   "line": "s3b",
+   "shot": "S3",
+   "start": 42.4,
+   "seconds": 4.883,
+   "text": "A study companion that can only say what your course says, and shows you exactly where."
+  },
+  {
+   "line": "s4a",
+   "shot": "S4",
+   "start": 49.1,
+   "seconds": 1.742,
+   "text": "Ask it anything about your course."
+  },
+  {
+   "line": "s4b",
+   "shot": "S4",
+   "start": 56.480000000000004,
+   "seconds": 2.472,
+   "text": "Every sentence of the answer carries a number."
+  },
+  {
+   "line": "s4c",
+   "shot": "S4",
+   "start": 60.988,
+   "seconds": 3.865,
+   "text": "One opens the textbook, at the page, with the passage outlined."
+  },
+  {
+   "line": "s4d",
+   "shot": "S4",
+   "start": 66.03399999999999,
+   "seconds": 3.067,
+   "text": "Another opens the lecture, at the second it was said."
+  },
+  {
+   "line": "s4e",
+   "shot": "S4",
+   "start": 84.914,
+   "seconds": 1.503,
+   "text": "The answer, and its proof."
+  },
+  {
+   "line": "s5a",
+   "shot": "S5",
+   "start": 89.3,
+   "seconds": 6.743,
+   "text": "Getting there takes more than reading text. This textbook's file has no equations in its text. They are drawings."
+  },
+  {
+   "line": "s5b",
+   "shot": "S5",
+   "start": 98,
+   "seconds": 5.411,
+   "text": "So Maris reads every page, every slide, and the board itself, with a vision model."
+  },
+  {
+   "line": "s5c",
+   "shot": "S5",
+   "start": 109.8,
+   "seconds": 7.14,
+   "text": "Nine hundred and sixty-one citable pieces of one course. Almost two thirds of them unreadable without vision."
+  },
+  {
+   "line": "s6a",
+   "shot": "S6",
+   "start": 120.3,
+   "seconds": 2.972,
+   "text": "Ask what the course does not cover, and it tells you so."
+  },
+  {
+   "line": "s6b",
+   "shot": "S6",
+   "start": 129.32399999999998,
+   "seconds": 2.211,
+   "text": "Even when the question sounds like physics."
+  },
+  {
+   "line": "s6c",
+   "shot": "S6",
+   "start": 138.303,
+   "seconds": 3.813,
+   "text": "Ask in Hinglish, and it answers in Hinglish, from the same page."
+  },
+  {
+   "line": "s7a",
+   "shot": "S7",
+   "start": 146.33333333333334,
+   "seconds": 5.788,
+   "text": "Then it turns the course into questions, each one checked by a second model, and by arithmetic."
+  },
+  {
+   "line": "s7b",
+   "shot": "S7",
+   "start": 152.33333333333334,
+   "seconds": 4.505,
+   "text": "A wrong answer is read, not just marked: the misconception, and the page."
+  },
+  {
+   "line": "s7c",
+   "shot": "S7",
+   "start": 158.43333333333334,
+   "seconds": 5.652,
+   "text": "Behind it, a model of what you know: nineteen concepts, linked by what depends on what."
+  },
+  {
+   "line": "s7d",
+   "shot": "S7",
+   "start": 167.53333333333333,
+   "seconds": 1.904,
+   "text": "Every estimate explains itself."
+  },
+  {
+   "line": "s7e",
+   "shot": "S7",
+   "start": 173.63333333333333,
+   "seconds": 3.033,
+   "text": "And your week is planned around what you are about to forget."
+  },
+  {
+   "line": "s7f",
+   "shot": "S7b",
+   "start": 179.53333333333333,
+   "seconds": 7.738,
+   "text": "And when a concept needs teaching, it cuts you a lesson: a short film on your weakest concept, made only from your own course."
+  },
+  {
+   "line": "s8a",
+   "shot": "S8",
+   "start": 194.8,
+   "seconds": 0.863,
+   "text": "We measured it."
+  },
+  {
+   "line": "s8b",
+   "shot": "S8",
+   "start": 196.20000000000002,
+   "seconds": 8.387,
+   "text": "Thirty-nine questions whose source we know. The right page, slide, or second is in the top three, eighty-seven percent of the time."
+  },
+  {
+   "line": "s8r",
+   "shot": "S8",
+   "start": 205.10000000000002,
+   "seconds": 5.978,
+   "text": "RAGAS scores the answers themselves: faithfulness, answer relevancy, and context precision."
+  },
+  {
+   "line": "s8c",
+   "shot": "S8",
+   "start": 212,
+   "seconds": 3.817,
+   "text": "Take vision away, and a quarter of what the answers need is gone."
+  },
+  {
+   "line": "s8g",
+   "shot": "S8",
+   "start": 216.5,
+   "seconds": 8.306,
+   "text": "Outside the course, it declined fourteen questions of fourteen. And ninety-eight percent of its cited sentences are fully supported."
+  },
+  {
+   "line": "s8d",
+   "shot": "S8",
+   "start": 226.10000000000002,
+   "seconds": 12.159,
+   "text": "With simulated students, adaptive practice beats random questions, and beats plain syllabus order for novices. Fast learners still do better with the syllabus. That is in the report too."
+  },
+  {
+   "line": "s8e",
+   "shot": "S8",
+   "start": 239.10000000000002,
+   "seconds": 5.118,
+   "text": "Every number in this film is in the repository, with the command that reproduces it."
+  },
+  {
+   "line": "s9a",
+   "shot": "S9",
+   "start": 247.2,
+   "seconds": 1.668,
+   "text": "Every answer shows its proof."
+  }
+ ],
+ "lecture": [
+  {
+   "start": 0,
+   "end": 12
+  },
+  {
+   "start": 72.514,
+   "end": 84.214
+  },
+  {
+   "start": 245.7,
+   "end": 250.1
+  }
+ ]
+}

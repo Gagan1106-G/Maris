@@ -1,0 +1,678 @@
+{
+ "version": "lesson-v2",
+ "concepts": 19,
+ "lessons_made": 19,
+ "too_little_material": [],
+ "scenes_kept": 76,
+ "scenes_dropped": 0,
+ "dropped_because": {},
+ "scenes_per_lesson": {
+  "mean": 4.0,
+  "ci95": 0.0,
+  "n": 19
+ },
+ "kinds": {
+  "read": 36,
+  "slide": 17,
+  "listen": 13,
+  "figure": 10
+ },
+ "lessons_with_a_worked_example": 17,
+ "example_steps": 59,
+ "textbook_scenes": 95,
+ "textbook_scenes_with_verified_quote": 63,
+ "lessons_with_the_lecturers_voice": 13,
+ "lessons_with_a_mistake": 19,
+ "lessons_with_a_recap": 19,
+ "recap_points": 53,
+ "lessons_ending_on_a_question": 19,
+ "narration_words_per_lesson": {
+  "mean": 245.7895,
+  "ci95": 19.2078,
+  "n": 19
+ },
+ "seconds_per_lesson_about": {
+  "mean": 118.3684,
+  "ci95": 8.248,
+  "n": 19
+ },
+ "narration_support": {
+  "lines_judged": 194,
+  "fully_supported": 0.9794,
+  "partly_supported": 0.0155,
+  "unsupported": 0.0052
+ },
+ "support_by_part": {
+  "example": {
+   "lines_judged": 59,
+   "fully_supported": 1.0,
+   "partly_supported": 0.0,
+   "unsupported": 0.0
+  },
+  "mistake": {
+   "lines_judged": 19,
+   "fully_supported": 1.0,
+   "partly_supported": 0.0,
+   "unsupported": 0.0
+  },
+  "recap": {
+   "lines_judged": 53,
+   "fully_supported": 0.9434,
+   "partly_supported": 0.0377,
+   "unsupported": 0.0189
+  },
+  "teaching": {
+   "lines_judged": 63,
+   "fully_supported": 0.9841,
+   "partly_supported": 0.0159,
+   "unsupported": 0.0
+  }
+ },
+ "own_mistake_found": {
+  "concepts": 19,
+  "found": 19,
+  "not_found": []
+ },
+ "models": {
+  "script": [
+   "gemini-3.5-flash-lite"
+  ],
+  "judge": [
+   "gemini-3.1-flash-lite"
+  ]
+ },
+ "per_concept": [
+  {
+   "concept": "Position, Displacement, and Average Velocity",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "slide": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 3,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 224,
+   "seconds_about": 110,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Instantaneous Velocity and Speed",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 1,
+    "slide": 1,
+    "figure": 1,
+    "listen": 1
+   },
+   "read": 4,
+   "read_with_quote": 2,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 235,
+   "seconds_about": 122,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Average and Instantaneous Acceleration",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "slide": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 2,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 226,
+   "seconds_about": 119,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Kinematic Equations for Constant Acceleration",
+   "scenes": 4,
+   "example_steps": 4,
+   "dropped": 0,
+   "kinds": {
+    "slide": 1,
+    "read": 2,
+    "listen": 1
+   },
+   "read": 6,
+   "read_with_quote": 2,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 2,
+   "ends_on_a_question": true,
+   "narration_words": 248,
+   "seconds_about": 118,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Free-Fall Motion",
+   "scenes": 4,
+   "example_steps": 4,
+   "dropped": 0,
+   "kinds": {
+    "read": 3,
+    "listen": 1
+   },
+   "read": 7,
+   "read_with_quote": 5,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 231,
+   "seconds_about": 115,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Kinematics via Integration",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "figure": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 1,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 287,
+   "seconds_about": 142,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "concept": "Forces and Free-Body Diagrams",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "slide": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 4,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 2,
+   "ends_on_a_question": true,
+   "narration_words": 225,
+   "seconds_about": 116,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "partly"
+   ]
+  },
+  {
+   "concept": "Newton's First Law and Inertia",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "slide": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 5,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 241,
+   "seconds_about": 118,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Newton's Second Law",
+   "scenes": 4,
+   "example_steps": 4,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "figure": 1,
+    "listen": 1
+   },
+   "read": 6,
+   "read_with_quote": 6,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 2,
+   "ends_on_a_question": true,
+   "narration_words": 238,
+   "seconds_about": 113,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Mass and Weight",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "slide": 2
+   },
+   "read": 5,
+   "read_with_quote": 4,
+   "hears_the_lecturer": false,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 242,
+   "seconds_about": 109,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Newton's Third Law",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "slide": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 3,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 267,
+   "seconds_about": 135,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Multi-Body Systems and Coupled Motion",
+   "scenes": 4,
+   "example_steps": 3,
+   "dropped": 0,
+   "kinds": {
+    "read": 3,
+    "figure": 1
+   },
+   "read": 6,
+   "read_with_quote": 4,
+   "hears_the_lecturer": false,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 290,
+   "seconds_about": 128,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Static and Kinetic Friction",
+   "scenes": 4,
+   "example_steps": 4,
+   "dropped": 0,
+   "kinds": {
+    "read": 1,
+    "slide": 1,
+    "figure": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 3,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 2,
+   "ends_on_a_question": true,
+   "narration_words": 221,
+   "seconds_about": 109,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Centripetal Force and Banked Curves",
+   "scenes": 4,
+   "example_steps": 0,
+   "dropped": 0,
+   "kinds": {
+    "read": 3,
+    "figure": 1
+   },
+   "read": 3,
+   "read_with_quote": 3,
+   "hears_the_lecturer": false,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 157,
+   "seconds_about": 74,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Drag Force and Terminal Velocity",
+   "scenes": 4,
+   "example_steps": 0,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "slide": 2
+   },
+   "read": 2,
+   "read_with_quote": 1,
+   "hears_the_lecturer": false,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 172,
+   "seconds_about": 80,
+   "support": [
+    "yes",
+    "partly",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Work Done by a Constant Force",
+   "scenes": 4,
+   "example_steps": 4,
+   "dropped": 0,
+   "kinds": {
+    "slide": 1,
+    "read": 1,
+    "figure": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 4,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 237,
+   "seconds_about": 122,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "partly"
+   ]
+  },
+  {
+   "concept": "Work Done by Variable Forces",
+   "scenes": 4,
+   "example_steps": 4,
+   "dropped": 0,
+   "kinds": {
+    "read": 1,
+    "figure": 1,
+    "slide": 2
+   },
+   "read": 5,
+   "read_with_quote": 4,
+   "hears_the_lecturer": false,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 316,
+   "seconds_about": 138,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Work-Energy Theorem",
+   "scenes": 4,
+   "example_steps": 4,
+   "dropped": 0,
+   "kinds": {
+    "slide": 1,
+    "read": 1,
+    "figure": 1,
+    "listen": 1
+   },
+   "read": 5,
+   "read_with_quote": 2,
+   "hears_the_lecturer": true,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 288,
+   "seconds_about": 139,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  },
+  {
+   "concept": "Power",
+   "scenes": 4,
+   "example_steps": 4,
+   "dropped": 0,
+   "kinds": {
+    "read": 2,
+    "figure": 1,
+    "slide": 1
+   },
+   "read": 6,
+   "read_with_quote": 5,
+   "hears_the_lecturer": false,
+   "mistake": "from the question bank",
+   "recap_points": 3,
+   "ends_on_a_question": true,
+   "narration_words": 325,
+   "seconds_about": 142,
+   "support": [
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "yes"
+   ]
+  }
+ ]
+}
