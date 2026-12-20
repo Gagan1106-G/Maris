@@ -720,3 +720,7 @@ table .r, table td.r, table th.r { text-align: right; }
 *::-webkit-scrollbar { width: 9px; height: 9px; }
 *::-webkit-scrollbar-thumb { background: var(--line-2); border-radius: 99px; border: 2px solid transparent; background-clip: padding-box; }
 *::-webkit-scrollbar-track { background: transparent; }
+
+/* A job in progress: the ● breathes while it is polled, so "working" and "stopped" look different. */
+.live { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.live::first-letter { color: var(--mastered); }

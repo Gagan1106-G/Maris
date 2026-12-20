@@ -131,16 +131,20 @@ export async function libraryView() {
         ? h("div.tiny", `Already in this course: ${saved.skipped.join(", ")}. To read one again, remove it from Sources first.`)
         : null,
       h("div.tiny", { style: "margin-top:4px" }, "Nothing has been read yet. Press Proceed when you have added everything, and Maris will read it all and build the course map."),
-      h("button.btn.sm", { style: "margin-top:8px", onclick: proceed }, "Proceed now"));
+      h("button.btn.sm", { style: "margin-top:8px", onclick: () => proceed() }, "Proceed now"));
     // Show them at once in the column too, ticked, so an upload is never invisible.
     for (const name of saved.files) { waiting.add(name); chosen.add(name); }
+    // The list of sources lives higher on this page, so it is drawn whenever it is on screen;
+    // the log right here always says what was added, and offers to read it.
     drawPending();
+    if (!column()) toast(`${saved.files.length} file(s) saved: press Proceed to read them (Sources, at the top)`);
   }
 
   // Which uploaded files to read: each waits with a tick, all ticked at first (a whole subject
   // at once is the common case), and the student can untick the ones that are not this course.
   const waiting = new Set(overview.pending || []);
   const chosen = new Set(waiting);
+  const column = () => document.getElementById("src-list");
 
   function pendingRow(name) {
     const tick = h("input", { type: "checkbox", checked: true, "aria-label": `Read ${name}`,
@@ -208,43 +212,82 @@ export async function libraryView() {
   // Proceed: after uploading a subject's PDFs, build one course map from all of them.
   // While a job runs the button is disabled: a second Proceed would only queue the same work again.
   let running = false;
-  async function proceed(only = null) {
-    if (running) return;
-    const files = only || [...chosen];
-    if (!files.length) return toast("Tick at least one file to read.");
-    running = true;
-    document.querySelectorAll(".btn").forEach((b) => { if (/Proceed|Read this/.test(b.textContent)) b.disabled = true; });
+  // Show a running job's log with a live mark: the ● alternates while it is polled, so a slow
+  // job and a stopped one look different, and no new line for 90 s is said out loud.
+  async function follow(job) {
     const lines = h("div.pre");
-    const status = h("div.tiny", { style: "margin-top:8px" }, "Reading the new files, then building the course map…");
+    const alive = h("div.tiny.live", { style: "margin-top:6px" });
     log.hidden = false;
-    log.replaceChildren(status, lines);
+    log.replaceChildren(h("div.tiny", { style: "margin-top:8px" }, "Reading the new files, then building the course map…"), lines, alive);
+    let beats = 0, idle = 0, lastLog = "";
+    const beat = () => {
+      beats += 1;
+      alive.textContent = `${beats % 2 ? "●" : "○"} working · checked ${beats}s ago`;
+    };
+    let current = job;
     try {
-      const job = await api(coursePath("/organise"), { files });
-      let current = job;
       while (current.status === "running") {
         await new Promise((resolve) => setTimeout(resolve, 1500));
+        beat();
         try {
           current = await api(`/jobs/${job.id}`);
         } catch (error) {
-          // The server restarted and the job record is gone: say so instead of polling forever.
           lines.textContent += `\nthe job could not be followed any more: ${error.message}. The files read so far are kept; reload the page and press Proceed again for the rest.`;
+          alive.textContent = "✕ stopped";
           return;
         }
-        lines.textContent = (current.log || []).slice(-8).join("\n");
+        const text = (current.log || []).slice(-8).join("\n");
+        idle = text === lastLog ? idle + 1 : 0;
+        lastLog = text;
+        lines.textContent = text;
         log.scrollTop = log.scrollHeight;
-      }
-      if (current.status === "done") {
-        toast(current.concepts !== undefined
-          ? `Read ${current.read || 0} file(s). Course map: ${current.topics} topics, ${current.concepts} concepts.`
-          : `Read ${current.read || 0} file(s).`);
-        if (current.failed && current.failed.length) toast(`${current.failed.length} file(s) could not be read: ${current.failed.join(", ")}`);
-        location.reload();
-      } else {
-        lines.textContent += `\nfailed: ${current.error}`;
-        log.append(h("button.btn.sm", { style: "margin-top:8px", onclick: () => location.reload() }, "Reload the page"));
+        if (idle > 60) alive.textContent = "… no new line for 90 s: a long page, or the model is slow. It is still being checked.";
       }
     } catch (error) {
-      lines.textContent = `failed: ${error.message}`;
+      lines.textContent += `\nfailed: ${error.message}`;
+      alive.textContent = "✕ stopped";
+      return;
+    }
+    alive.textContent = current.status === "done" ? "✓ done" : "✕ stopped";
+    if (current.status === "done") {
+      toast(current.concepts !== undefined
+        ? `Read ${current.read || 0} file(s). Course map: ${current.topics} topics, ${current.concepts} concepts.`
+        : `Read ${current.read || 0} file(s).`);
+      if (current.failed && current.failed.length) toast(`${current.failed.length} file(s) could not be read: ${current.failed.join(", ")}`);
+      location.reload();
+    } else {
+      lines.textContent += `\nfailed: ${current.error}`;
+      log.append(h("button.btn.sm", { style: "margin-top:8px", onclick: () => location.reload() }, "Reload the page"));
+    }
+  }
+
+  async function proceed(only = null) {
+    if (running) return;
+    const files = only || [...chosen];
+    if (!files.length) {
+      if (waiting.size) {
+        toast("Tick at least one file to read (the boxes under Sources).");
+        column()?.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else if (overview.sources && overview.sources.length) {
+        // Everything uploaded is already read: Proceed's remaining work is the course map,
+        // which is exactly what rebuilds after a map was lost.
+        try {
+          const job = await api(coursePath("/organise"), { files: [] });
+          toast("Every file is already read. Rebuilding the course map from them…");
+          await follow(job);
+        } catch (error) {
+          toast(`Could not rebuild the map: ${error.message}`);
+        }
+      } else {
+        toast("Nothing is waiting to be read: upload a file first.");
+      }
+      return;
+    }
+    running = true;
+    document.querySelectorAll(".btn").forEach((b) => { if (/Proceed|Read this/.test(b.textContent)) b.disabled = true; });
+    try {
+      await follow(await api(coursePath("/organise"), { files }));
+    } catch (error) {
       toast(`Proceed failed: ${error.message}`);
     } finally {
       running = false;

@@ -63,6 +63,8 @@ class Jobs(dict):
             pass
 
     def __setitem__(self, key, value):
+        if isinstance(value, dict) and value.get("status") == "running":
+            value["heartbeat"] = time.time()      # the last moment this job was known to be alive
         super().__setitem__(key, value)
         self._save()
 
@@ -700,6 +702,8 @@ def organise_course(course_id: str, body: Proceed | None = None) -> dict:
                 failed_files.append(name)
                 jobs[job_id]["log"].append(f"{name}: FAILED, {jobs[sub].get('error', 'could not be read')}")
         try:
+            if not db.one("SELECT id FROM units LIMIT 1"):
+                raise RuntimeError("nothing has been read into this course yet: upload material and press Proceed")
             jobs[job_id]["log"].append("building the course map from all the material")
             result = organise(db, jobs[job_id]["log"].append)
             index_for(course_id, db).reload()
@@ -835,7 +839,15 @@ def youtube_read(course_id: str, body: YoutubeRead) -> dict:
 def job(job_id: str) -> dict:
     if job_id not in jobs:
         raise HTTPException(404, "unknown job")
-    return jobs[job_id]
+    record = jobs[job_id]
+    if record.get("status") == "running":
+        last = record.get("heartbeat") or 0
+        if last and time.time() - last > 15 * 60:
+            # Nothing has touched it for a quarter of an hour: the process it ran in is gone.
+            record = {"id": job_id, "status": "lost",
+                      "error": "the server stopped while this was running, so it is no longer progressing. What was read is kept: press Proceed again to continue."}
+            jobs[job_id] = record
+    return record
 
 
 # ---- evaluation results and files -----------------------------------------------------------
